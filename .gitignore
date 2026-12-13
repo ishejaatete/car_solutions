@@ -1,0 +1,7 @@
+/*
+!/.gitignore
+!/README.md
+!/database/
+!/wp-content/
+/wp-content/*
+!/wp-content/uploads/
